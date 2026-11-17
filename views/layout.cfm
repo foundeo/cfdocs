@@ -106,6 +106,7 @@
 							<li><a href="/reports/missing-examples.cfm">Missing Examples</a></li>
 							<li><a href="/reports/missing-related.cfm">Missing Related Links</a></li>--->
 							<li><a href="/utilities/json/">Add an Example</a></li>
+							<li><a href="https://github.com/foundeo/cfdocs" rel="noopener">GitHub Repository</a></li>
 							<li><a href="https://github.com/foundeo/cfdocs/issues">More...</a></li>
 						</ul>
 					</li>
@@ -172,8 +173,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha256-nuL8/2cJ5NDSSwnKD8VqreErSWHtnEP9E7AySL+1ev4=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/typeahead.js/0.11.1/typeahead.bundle.min.js" integrity="sha256-RWiU4omUU7tQ2M3wmRQNW9UL50MB4CucbRPCbsQv+X0=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <cfoutput><script src="#request.assetBaseURL#script.js"></script></cfoutput>
-<cfparam name="request.gitFilePath" default="/">
-<cfoutput><a href="https://github.com/foundeo/cfdocs#request.gitFilePath#" rel="nofollow noopener" class="visible-lg visible-md"><span id="forkme">Fork me on GitHub</span></a></cfoutput>
 <cfif request.hasExamples><script src="https://cdn.jsdelivr.net/npm/code-prettify@0.1.0/loader/prettify.js" integrity="sha256-RBziwa17lG5sX8W6h1PxFJnp3nG2GDPYfTFRCK2kjyI=" crossorigin="anonymous" referrerpolicy="no-referrer"></script></cfif>
 </body>
 </html>

@@ -37,9 +37,6 @@
   
   /* Semantic Colors */
   --link-color: #0088cc;
-  --fork-me-bg: #e3e3e3;
-  --fork-me-border: #c2c2c2;
-  --fork-me-text: #484848;
   
   /* Labels & Tags */
   --label-acf-bg: #069;
@@ -100,9 +97,6 @@
     
     /* Semantic Colors */
     --link-color: #4fc1ff;
-    --fork-me-bg: #3e3e42;
-    --fork-me-border: #555555;
-    --fork-me-text: #b0b0b0;
     
     /* Labels & Tags (adjusted for dark mode) */
     --label-acf-bg: #1a4d7a;
@@ -151,9 +145,6 @@
   --dropdown-hover-bg: #264f78;
   --dropdown-hover-text: #d4d4d4;
   --link-color: #4fc1ff;
-  --fork-me-bg: #3e3e42;
-  --fork-me-border: #555555;
-  --fork-me-text: #b0b0b0;
   --label-acf-bg: #1a4d7a;
   --label-acf-hover: #2d6ba3;
   --label-lucee-bg: #2a5a66;
@@ -194,9 +185,6 @@
   --dropdown-hover-bg: #0088cc;
   --dropdown-hover-text: #000000;
   --link-color: #0088cc;
-  --fork-me-bg: #e3e3e3;
-  --fork-me-border: #c2c2c2;
-  --fork-me-text: #484848;
   --label-acf-bg: #069;
   --label-acf-hover: #246;
   --label-lucee-bg: #449caf;
@@ -241,52 +229,6 @@ h2 .item-name { font-weight:bold; font-family: Menlo,Monaco,Consolas,"Courier Ne
 .listing { text-align: center; }
 #syntax { font-weight:bold; }
 #syntax > code { white-space: pre; padding: 0; }
-#forkme {
-  width: 12em;
-  height: 12em;
-  position: absolute;
-  overflow: hidden;
-  top: 0;
-  right: 0;
-  z-index: 9999;
-  pointer-events: none;
-  text-decoration: none;
-  text-indent: -999999px;
-}
-#forkme::before {
-  content: "";
-  background-color: var(--fork-me-bg);
-  border-top: 1.5px dashed var(--fork-me-border);
-  border-bottom: 1.5px dashed var(--fork-me-border);
-  pointer-events: auto;
-  display: block;
-  position: absolute;
-  width: 15em;
-  height: 1.7em;
-  top: 3em;
-  right: -3.5em;
-  box-sizing: content-box;
-  transform: rotate(45deg);
-}
-#forkme::after {
-  content: "Fork me on GitHub";
-  color: var(--fork-me-text);
-  text-decoration: none;
-  text-align: center;
-  text-indent: 0;
-  line-height: 25px;
-  letter-spacing: -0.6px;
-  word-spacing: 1px;
-  font-weight: 700;
-  position: absolute;
-  display: block;
-  width: 15em;
-  height: 1.7em;
-  top: 3em;
-  right: -3.5em;
-  box-sizing: content-box;
-  transform: rotate(45deg);
-}
 .twitter-typeahead {
   width:100%
 }
