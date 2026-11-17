@@ -78,6 +78,11 @@ Lucee supports the following shorthand for the `CONTAINS` and `DOES NOT CONTAIN`
 
 Both code examples are equivalent.
 
+### Other Operators
+
+* [Elvis Operator](/elvis) `?:` CF11+
+* [New Operator](/new) `new` CF9+
+
 ## Compatibility Notes
 
 The operators `==`, `!=`, `<`, `<=`, `>`, and `>=` do not work in tags such as cfif or cfset in Adobe ColdFusion (as of Version 2016). However the `==`, `!=`, `<`, and `<=` operators work from tags on Lucee, but `>` and `>=` do not.

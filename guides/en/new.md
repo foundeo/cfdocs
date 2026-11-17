@@ -61,3 +61,4 @@ To create a new instance of a Java object in CF2018+ you can use:
 
     map = new java("java.util.HashMap");
 
+See the [Operators guide](/operators) for other CFML operators.

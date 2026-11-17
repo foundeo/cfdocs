@@ -80,10 +80,16 @@
 					<li class="dropdown">
 						<a href="##" class="dropdown-toggle" data-toggle="dropdown">Guides <b class="caret"></b></a>
 						<ul class="dropdown-menu">
+							<li><a href="/guides/">All Guides</a></li>
+							<li class="divider"></li>
 							<li><a href="#linkTo("application-cfc")#">Application.cfc</a></li>
-						<cfloop collection="#application.guides#" item="guide">
-							<li><a href="#linkTo(guide)#">#application.guides[guide]#</a></li>
-						</cfloop>
+							<li><a href="#linkTo("types")#">Data Types</a></li>
+							<li><a href="#linkTo("scopes")#">Scopes</a></li>
+							<li><a href="#linkTo("operators")#">Operators</a></li>
+							<li><a href="#linkTo("datetime")#">Date Time Formatting</a></li>
+							<li><a href="#linkTo("script")#">CFScript Syntax</a></li>
+							<li><a href="#linkTo("error-handling")#">Error Handling</a></li>
+							<li><a href="#linkTo("security")#">Security</a></li>
 						</ul>
 					</li>
 					<li class="dropdown">

@@ -69,3 +69,5 @@ Nesting examples for `if`/`elseif`/`else`. Note: It's not advisable to nest it b
     result = stage1.firstOperand ? stage1.secondOperand : stage2.firstOperand ? stage2.secondOperand : stage1.thirdOperand;
     value = "nineteen";
     result = isNumeric(value) ? "it's numeric" : (reFind("[A-Za-z]",value) > 0) ? "it's alphabetic" : "it's neither"; // "it's alphabetic"
+
+See the [Operators guide](/operators) for other CFML operators.
