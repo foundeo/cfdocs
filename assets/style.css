@@ -117,7 +117,9 @@
     /* Syntax */
     --syntax-highlight: #ff7f7f;
     --code-text: #d4d4d4;
-    --code-inline-bg: #2b2b2b;
+    --code-inline-bg: #2d2d30;
+    --code-inline-text: #e6e6e6;
+    --code-inline-border: #3e3e42;
   }
 }
 
@@ -162,6 +164,9 @@
   --label-boxlang-hover: #2a7a50;
   --syntax-highlight: #ff7f7f;
   --code-text: #d4d4d4;
+  --code-inline-bg: #2d2d30;
+  --code-inline-text: #e6e6e6;
+  --code-inline-border: #3e3e42;
 }
 
 [data-theme="light"] {
@@ -478,7 +483,8 @@ h1,h2,h3,h4,h5,h6 {
    Exclude code inside <pre> so block code styling remains controlled by pre.prettyprint. */
 [data-theme="dark"] :not(pre) > code {
   background-color: var(--code-inline-bg) !important;
-  color: var(--syntax-highlight) !important;
+  color: var(--code-inline-text) !important;
+  border: 1px solid var(--code-inline-border);
   padding: 0 0.25em;
   border-radius: 3px;
   font-family: Menlo,Monaco,Consolas,"Courier New",monospace;
@@ -487,7 +493,8 @@ h1,h2,h3,h4,h5,h6 {
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) :not(pre) > code {
     background-color: var(--code-inline-bg) !important;
-    color: var(--syntax-highlight) !important;
+    color: var(--code-inline-text) !important;
+    border: 1px solid var(--code-inline-border);
     padding: 0 0.25em;
     border-radius: 3px;
     font-family: Menlo,Monaco,Consolas,"Courier New",monospace;
