@@ -467,11 +467,54 @@ pre.prettyprint {
   line-height: 21px;
 }
 
-/* Light-mode override: use a black background for prettify code examples */
-html:not([data-theme]) pre.prettyprint,
-html[data-theme="light"] pre.prettyprint {
+/* Light mode: code examples in .example-panel keep a black background */
+html[data-theme="light"] .example-panel pre.prettyprint {
   background-color: #000 !important;
   border-color: #333 !important;
+}
+@media (prefers-color-scheme: light) {
+  html:not([data-theme]) .example-panel pre.prettyprint {
+    background-color: #000 !important;
+    border-color: #333 !important;
+  }
+}
+
+/* Light mode: other code blocks use a light background with the light Tomorrow palette */
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) {
+  background-color: #f6f8fa !important;
+  border-color: #d0d7de !important;
+  color: #4d4d4c !important;
+}
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .pln, html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .pun, html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .opn, html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .clo { color: #4d4d4c; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .str { color: #718c00; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .kwd { color: #8959a8; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .com { color: #8e908c; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .typ { color: #4271ae; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .lit { color: #f5871f; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .tag { color: #c82829; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .atn { color: #f5871f; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .atv { color: #3e999f; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .dec { color: #f5871f; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .var { color: #c82829; }
+html[data-theme="light"] pre.prettyprint:not(.example-panel pre) .fun { color: #4271ae; }
+@media (prefers-color-scheme: light) {
+html:not([data-theme]) pre.prettyprint:not(.example-panel pre) {
+  background-color: #f6f8fa !important;
+  border-color: #d0d7de !important;
+  color: #4d4d4c !important;
+}
+html:not([data-theme]) pre.prettyprint .pln, html:not([data-theme]) pre.prettyprint .pun, html:not([data-theme]) pre.prettyprint .opn, html:not([data-theme]) pre.prettyprint .clo { color: #4d4d4c; }
+html:not([data-theme]) pre.prettyprint .str { color: #718c00; }
+html:not([data-theme]) pre.prettyprint .kwd { color: #8959a8; }
+html:not([data-theme]) pre.prettyprint .com { color: #8e908c; }
+html:not([data-theme]) pre.prettyprint .typ { color: #4271ae; }
+html:not([data-theme]) pre.prettyprint .lit { color: #f5871f; }
+html:not([data-theme]) pre.prettyprint .tag { color: #c82829; }
+html:not([data-theme]) pre.prettyprint .atn { color: #f5871f; }
+html:not([data-theme]) pre.prettyprint .atv { color: #3e999f; }
+html:not([data-theme]) pre.prettyprint .dec { color: #f5871f; }
+html:not([data-theme]) pre.prettyprint .var { color: #c82829; }
+html:not([data-theme]) pre.prettyprint .fun { color: #4271ae; }
 }
 
 /* Dark-mode prettify blocks: remove inline code and span backgrounds inside the block */
@@ -771,4 +814,20 @@ pre.prettyprint + .btn,
   background-color: var(--panel-bg) !important;
   border-color: var(--border-medium) !important;
   color: var(--text-primary) !important;
+}
+/* Inline code inside alerts: blend with the alert colors instead of using the default code box */
+.alert code,
+[data-theme] .alert code,
+:root:not([data-theme]) .alert code {
+  background-color: rgba(0, 0, 0, 0.08) !important;
+  color: inherit !important;
+  border: 0 !important;
+}
+[data-theme="dark"] .alert code {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .alert code {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+  }
 }

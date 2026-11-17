@@ -336,7 +336,7 @@
 			<cfset example_index = 0>
 			<cfloop array="#data.examples#" index="ex">
 				<cfset example_index = example_index + 1>
-				<div class="panel panel-default">
+				<div class="panel panel-default example-panel">
 					<div class="panel-heading" role="tab" id="headingOne">
 						<h4 class="panel-title" id="ex#example_index#">
 							<a role="button" data-toggle="collapse" data-parent="##accordion" href="##collapseEx#example_index#" aria-expanded="#example_index lte 5#" aria-controls="collapseEx#example_index#"<cfif example_index gt 5> class="collapsed"</cfif>>
