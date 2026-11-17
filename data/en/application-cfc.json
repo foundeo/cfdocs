@@ -77,6 +77,11 @@
 	},
 	"links": [
 		{
+		    "title":"Scopes Guide",
+		    "description":"Overview of CFML scopes, including the session, application and request scopes and how unscoped variables are found",
+		    "url":"/scopes"
+		},
+		{
 		    "title":"Learn CF in a Week: Application.cfc",
 		    "description":"Tutorial showing how to use Application.cfc",
 		    "url":"http://www.learncfinaweek.com/week1/Application_cfc/"

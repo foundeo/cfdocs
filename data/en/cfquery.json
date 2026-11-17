@@ -40,6 +40,11 @@
 	},
 	"links": [
 		{
+			"title":"Query of Queries Guide",
+			"url":"/query-of-queries",
+			"description":"How to run SQL against query variables in memory with dbtype=\"query\"."
+		},
+		{
 			"title":"Adobe Query of Queries User Guide",
 			"url":"https://helpx.adobe.com/coldfusion/developing-applications/accessing-and-using-data/using-query-of-queries/query-of-queries-user-guide.html",
 			"description":"From the Adobe documentation, useful to see what SQL statements are supported."

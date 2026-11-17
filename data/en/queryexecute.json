@@ -11,7 +11,9 @@
 		"boxlang": {"minimum_version":"1.0.0", "notes":"", "docs":"https://boxlang.ortusbooks.com/boxlang-language/reference/built-in-functions/jdbc/queryexecute"},
 		"rustcfml": {"minimum_version": "", "notes": "QoQ supports LIMIT/OFFSET, scalar subqueries, derived tables, CASE (superset over Lucee). result= metadata has fewer fields than Lucee."}
 		},
-	"links":[],
+	"links":[
+		{"title":"Query of Queries Guide", "url":"/query-of-queries", "description":"How to run SQL against query variables in memory using dbtype=\"query\" in the options struct."}
+	],
 	"params":[
 		{"name":"sql","description":"SQL string to execute.","values":[],"default":"","type":"string","required":true},
 		{"name":"params","description":"Array or Struct of parameter values. When passing an array use ? as place holders. When passing a struct use :keyName where keyName is the name of the key in the structure corresponding to the parameter. The struct or array can be a struct with keys such as the following.","values":[],"default":"","type":"any","required":false},

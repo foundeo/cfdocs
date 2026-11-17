@@ -23,7 +23,13 @@
 		"openbd": {"minimum_version":"", "notes":"", "docs":"http://openbd.org/manual/?/tag/cfcookie"},
 		"rustcfml": {"minimum_version": ""}
 	},
-	"links": [],
+	"links": [
+		{
+		    "title":"Cookie Scope",
+		    "description":"Reading and setting cookies with the cookie scope, and how cookie name case is handled",
+		    "url":"/scopes#cookie-scope"
+		}
+	],
 	"examples": [
 		{
 			"title": "Script Syntax",
